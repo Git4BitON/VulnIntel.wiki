@@ -1,4 +1,4 @@
-# Welcome to the VulnIntel wiki!
+# Welcome to the Vulnerability Intelligence wiki!
 
 This is a project to list all the top vulnerability intelligence portals which includes National CERTs, portals which list the information about POC for specific CVEs. Maybe in future will add ways to scrape these websites and consolidate or group similar advisories.
 
